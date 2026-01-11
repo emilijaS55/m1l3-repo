@@ -1,0 +1,1 @@
+# bot dla bana polzovatelej
